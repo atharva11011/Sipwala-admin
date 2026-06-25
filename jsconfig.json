@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+      // ...
+      // Temporarily ignore deprecations from TypeScript 6.x about baseUrl
+      "ignoreDeprecations": "6.0",
+      "baseUrl": ".",
+      "paths": {
+        "@/*": [
+          "./src/*"
+        ]
+      }
+      // ...
+    }
+  }
+  
